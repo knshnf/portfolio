@@ -20,8 +20,16 @@
             "name": "Designing a Collection of Portable Image Enhancement for Smartphones",
             "role": "Co-author, IEEE M2VIP 2025",
             "description": "Five-stage Capture, Reduce, Process, Post-process, and Save pipeline for running image enhancement on resource-constrained smartphones, including multi-image super-resolution, dehazing, and shadow removal. Smartphone implementations stay within 5% of desktop baselines in structural similarity.",
-            "link": "https://doi.org/10.1109/M2VIP67511.2025.11165605",
-            "linkText": "IEEE Xplore",
+            "links": [
+                {
+                    "url": "https://doi.org/10.1109/M2VIP67511.2025.11165605",
+                    "text": "IEEE Xplore"
+                },
+                {
+                    "url": "https://www.researchgate.net/publication/395774787_Designing_a_Collection_of_Portable_Image_Enhancement_for_Smartphones",
+                    "text": "ResearchGate"
+                }
+            ],
             "tags": ["Computer Vision", "Image Enhancement", "Mobile"],
             "date": "August 2025"
         },
