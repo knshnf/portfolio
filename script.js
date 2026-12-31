@@ -20,10 +20,11 @@ function renderSection(item, subtitle) {
 
     section += "<p>" + item.description;
 
-    if (item.link !== "") {
-        section += " <a href=\"" + item.link +
-            "\" target=\"_blank\" rel=\"noopener noreferrer\"> " + (item.linkText || "GitHub") + " </a>";
-    }
+    var links = item.links || (item.link ? [{ url: item.link, text: item.linkText || "GitHub" }] : []);
+    $.each(links, function(i, link) {
+        section += " <a href=\"" + link.url +
+            "\" target=\"_blank\" rel=\"noopener noreferrer\"> " + link.text + " </a>";
+    });
 
     section += "</p>";
 
